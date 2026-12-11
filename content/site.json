@@ -45,16 +45,13 @@
   },
   "links": [
     {
-      "label": "Email",
-      "url": "mailto:cautiousjh@snu.ac.kr"
+      "label": "CV",
+      "url": "https://drive.google.com/file/d/12o9VEQjNbDq_iieLeEdzwA9HywopnuXc/view?usp=drive_link"
     },
     {
       "label": "Google Scholar",
-      "url": "https://scholar.google.com/citations?user=tAw1VZwAAAAJ&hl=en"
-    },
-    {
-      "label": "CV",
-      "url": "https://drive.google.com/file/d/12o9VEQjNbDq_iieLeEdzwA9HywopnuXc/view?usp=drive_link"
+      "display_label": "Scholar",
+      "url": "https://scholar.google.com/citations?user=e-dduxQAAAAJ&hl=en"
     },
     {
       "label": "LinkedIn",

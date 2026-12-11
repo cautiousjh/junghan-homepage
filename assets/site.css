@@ -30,6 +30,7 @@ h1 { margin:0 0 12px; font-size:clamp(35px,4vw,44px); font-weight:400; line-heig
 .profile-aside { min-width:0; }
 .profile-links { display:flex; flex-wrap:wrap; justify-content:center; gap:8px 14px; margin-top:15px; }
 .profile-links a { display:inline-flex; align-items:center; gap:5px; font-size:13px; font-weight:500; color:var(--accent); text-decoration:none; white-space:nowrap; }
+.profile-links .profile-email { flex-basis:100%; justify-content:center; }
 .profile-links a span { text-decoration:underline; text-decoration-color:#8aa9b7; text-decoration-thickness:1px; text-underline-offset:4px; }
 .profile-links a:hover,.profile-links a:focus-visible { color:#123c50; }
 .profile-links a:hover span,.profile-links a:focus-visible span { text-decoration-color:currentColor; }
@@ -205,6 +206,7 @@ h2 { font-size:26px; font-weight:500; line-height:1.3; letter-spacing:-.45px; ma
  .bio,.profile-links { grid-column:1/-1; } .profile-copy,.profile-aside { display:contents; }
  .identity { grid-column:1; grid-row:1; align-self:center; } .portrait { grid-column:2; grid-row:1; }
  .affiliation { margin-bottom:0; } .bio { grid-row:2; } .profile-links { grid-row:3; margin-top:-18px; justify-content:flex-start; gap:10px 23px; }
+ .profile-links .profile-email { justify-content:flex-start; }
  .publications { margin-top:45px; } .site-footer { margin-inline:24px; }
 }
 @media(max-width:480px) {

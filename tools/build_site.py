@@ -44,7 +44,7 @@ def link(item, cls=''):
 def link_icon(cls='section-link-icon', size=19):
     return f'<svg class="{cls}" width="{size}" height="{size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 3h6v6M10 14 21 3"/><path d="M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/></svg>'
 
-def profile_link(item):
+def profile_link(item, cls=''):
     paths = {
         'Email': '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/>',
         'Google Scholar': '<path d="m2 9 10-6 10 6-10 6-10-6Zm4 3v6c3 3 9 3 12 0v-6M22 9v8"/>',
@@ -53,7 +53,8 @@ def profile_link(item):
     }
     shape = paths.get(item['label'], '')
     icon = f'<svg class="profile-link-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">{shape}</svg>' if shape else ''
-    return link(item).replace(e(item['label']) + '</a>', icon + '<span>' + e(item['label']) + '</span></a>')
+    label = item.get('display_label', item['label'])
+    return link(item, cls).replace(e(item['label']) + '</a>', icon + '<span>' + e(label) + '</span></a>')
 
 def render_news(items):
     if not items:
@@ -315,6 +316,7 @@ if site.get('research_interests'):
         </figure><script src="/assets/research-diagram.js?v={script_hash}" defer></script>'''
     interests = f'<section class="research-interests" aria-labelledby="research-interests-title"><h2 id="research-interests-title">Research interests</h2><div class="research-interests-layout"><ul>{items}</ul>{visual}</div></section>'
 social = ''.join(profile_link(x) for x in site['links'])
+social += profile_link({'label': 'Email', 'display_label': site['email'], 'url': 'mailto:' + site['email']}, 'profile-email')
 scholar = next(x for x in site['links'] if x['label'] == 'Google Scholar')
 cv = next(x for x in site['links'] if x['label'] == 'CV')
 main = f'''<section class="profile" id="about" aria-labelledby="profile-name">

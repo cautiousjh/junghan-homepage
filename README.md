@@ -205,8 +205,12 @@ year within each section, newest first, with no visible bullets or numbers.
 Edit the JSON for future updates; do not copy CV source documents into this repo.
 Award labels in parentheses are displayed in bold while retaining the CV text.
 
-The Email, Google Scholar and CV links sit beneath the portrait on desktop.
-At widths up to 760px they remain a full-width row below the introduction.
+CV, Scholar and LinkedIn appear in one row beneath the portrait on desktop.
+The full email address follows on its own underlined row with an envelope icon.
+The address comes from `email` in `content/site.json` and links through `mailto:`
+to the visitor's configured email application. `display_label` optionally shortens
+a profile link's visible label without changing its canonical label or URL.
+At widths up to 760px the two rows appear below the introduction, aligned left.
 
 ## Education
 
