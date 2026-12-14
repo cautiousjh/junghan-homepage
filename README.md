@@ -237,6 +237,6 @@ Boundary shows the task and brain results; fNIRS shows the device and delay/deci
 DBS and macaque thumbnails use the supplied PNGs in full. No scientific pixels,
 data, labels, or source slide files were edited.
 
-Education items may include `projects` with a `title` and optional `url`. These render as small 12px bullets under the degree. Undergraduate demo links were supplied by the owner; the two laboratory research topics come from the November 2026 CV.
+Education items may include `projects` with a `title` and optional `url`. These render as 14px bullets under the degree. Undergraduate demo links were supplied by the owner; the two laboratory research topics come from the November 2026 CV.
 
 Sharing images: `sharing_image` is optional. The current override uses the approved human/AI illustration and a large-image card. With no override, Open Graph and Twitter fall back to the existing `portrait`, with a compact Twitter summary card. Previous graphics are retained as unused assets; local MRI materials are not part of the public repository.

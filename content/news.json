@@ -6,6 +6,10 @@
   {
     "date": "2026-12",
     "text": "Our work on navigation training and episodic memory was featured in the Korean media.",
+    "link": {
+      "label": "navigation training and episodic memory",
+      "url": "https://doi.org/10.1038/s41467-026-79267-1"
+    },
     "sources": [
       {
         "label": "BRIC Interview",
@@ -27,7 +31,11 @@
   },
   {
     "date": "2026-10",
-    "text": "Our paper, “A spatiotemporal scaffold in the human subiculum supports episodic memory and its enhancement through navigation training,” has been accepted for publication in Nature Communications.",
+    "text": "Our paper, “A spatiotemporal scaffold in the human subiculum supports episodic memory and its enhancement through navigation training,” has been accepted for publication in Nature Communications. [Paper]",
+    "link": {
+      "label": "[Paper]",
+      "url": "https://doi.org/10.1038/s41467-026-79267-1"
+    },
     "journal_titles": [
       "Nature Communications"
     ]
