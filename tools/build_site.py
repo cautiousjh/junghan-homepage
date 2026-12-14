@@ -70,11 +70,10 @@ def render_news(items):
         for journal in item.get('journal_titles', []):
             journal = e(journal)
             text = text.replace(journal, f'<cite>{journal}</cite>')
-        description = f'<p>{text}</p>'
         if item.get('sources'):
             sources = ''.join(link(source) for source in item['sources'])
-            description = f'<div>{description}<div class="news-sources">{sources}</div></div>'
-        entries.append(f'<li><time datetime="{e(item["date"])}">{label}</time>{description}</li>')
+            text += f' <span class="news-sources">{sources}</span>'
+        entries.append(f'<li><time datetime="{e(item["date"])}">{label}</time><p>{text}</p></li>')
     visible_limit = 5
     body = '<ul class="news-list" role="list">' + ''.join(entries[:visible_limit]) + '</ul>'
     if len(entries) > visible_limit:

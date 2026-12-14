@@ -118,7 +118,7 @@ The approved layout is shown in
 `../design/natcomm-task-pair-schematic-20261123/web-mobile.png`.
 
 News is managed in `content/news.json` and appears before Publications. An optional
-`sources` array of `label` and `url` pairs adds a row of coverage links below an item.
+`sources` array of `label` and `url` pairs adds coverage links inline after the news text.
 Entries in the same month keep their file order. Each item
 has `date` (`YYYY-MM`) and `text`, with an optional `link` containing `label` and
 `url`. Journal names in an optional `journal_titles` array are rendered in italics
