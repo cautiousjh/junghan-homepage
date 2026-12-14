@@ -70,7 +70,11 @@ def render_news(items):
         for journal in item.get('journal_titles', []):
             journal = e(journal)
             text = text.replace(journal, f'<cite>{journal}</cite>')
-        entries.append(f'<li><time datetime="{e(item["date"])}">{label}</time><p>{text}</p></li>')
+        description = f'<p>{text}</p>'
+        if item.get('sources'):
+            sources = ''.join(link(source) for source in item['sources'])
+            description = f'<div>{description}<div class="news-sources">{sources}</div></div>'
+        entries.append(f'<li><time datetime="{e(item["date"])}">{label}</time>{description}</li>')
     body = '<ul class="news-list" role="list">' + ''.join(entries[:3]) + '</ul>'
     if len(entries) > 3:
         chevron = '<svg width="14" height="14" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 7.5 5 5 5-5"/></svg>'

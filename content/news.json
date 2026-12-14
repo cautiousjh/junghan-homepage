@@ -1,5 +1,27 @@
 [
   {
+    "date": "2026-12",
+    "text": "Our abstract, “Semantic boundaries segment experience and link events in temporal memory,” was accepted for presentation at COSYNE 2027 in Montréal, Canada."
+  },
+  {
+    "date": "2026-12",
+    "text": "Our work on navigation training and episodic memory was featured in the Korean media.",
+    "sources": [
+      {
+        "label": "BRIC Interview",
+        "url": "https://www.ibric.org/bric/hanbitsa/han-interview.do?mode=view&id=104109&authorId=54564#!/list"
+      },
+      {
+        "label": "SNU Press Release",
+        "url": "https://www.snu.ac.kr/snunow/press?md=v&bbsidx=180785"
+      },
+      {
+        "label": "UNN",
+        "url": "https://news.unn.net/news/articleView.html?idxno=602210"
+      }
+    ]
+  },
+  {
     "date": "2026-11",
     "text": "Giving a talk titled “From AI Interpretability to Human Cognitive Augmentation” at the HAI Horizons 2.0 workshop during HAI 2026 in Osaka, Japan."
   },
