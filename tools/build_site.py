@@ -75,10 +75,11 @@ def render_news(items):
             sources = ''.join(link(source) for source in item['sources'])
             description = f'<div>{description}<div class="news-sources">{sources}</div></div>'
         entries.append(f'<li><time datetime="{e(item["date"])}">{label}</time>{description}</li>')
-    body = '<ul class="news-list" role="list">' + ''.join(entries[:3]) + '</ul>'
-    if len(entries) > 3:
+    visible_limit = 5
+    body = '<ul class="news-list" role="list">' + ''.join(entries[:visible_limit]) + '</ul>'
+    if len(entries) > visible_limit:
         chevron = '<svg width="14" height="14" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 7.5 5 5 5-5"/></svg>'
-        body += '<details class="news-archive"><summary><span class="news-show-more">Show more</span><span class="news-show-less">Show less</span>' + chevron + '</summary><ul class="news-list" role="list">' + ''.join(entries[3:]) + '</ul></details>'
+        body += '<details class="news-archive"><summary><span class="news-show-more">Show more</span><span class="news-show-less">Show less</span>' + chevron + '</summary><ul class="news-list" role="list">' + ''.join(entries[visible_limit:]) + '</ul></details>'
     return '<section class="extra-section news-section" id="news" aria-labelledby="news-title"><h2 id="news-title">News</h2>' + body + '</section>'
 
 def render_paper(p):

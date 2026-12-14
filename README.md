@@ -123,9 +123,9 @@ Entries in the same month keep their file order. Each item
 has `date` (`YYYY-MM`) and `text`, with an optional `link` containing `label` and
 `url`. Journal names in an optional `journal_titles` array are rendered in italics
 using `<cite>`; the source text stays plain text. Items sort newest first.
-The latest three are visible; older items appear
+The latest five are visible; older items appear
 under a native Show more / Show less disclosure with a chevron. The control is
-omitted when there are three or fewer items. Use only confirmed dates and facts.
+omitted when there are five or fewer items. Use only confirmed dates and facts.
 Beyond research uses `activity_icons` with `after` and `symbol` to place one small
 decorative emoji beside each sport while preserving the paragraph text.
 
