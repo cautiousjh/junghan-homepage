@@ -79,7 +79,7 @@ h2 { font-size:26px; font-weight:500; line-height:1.3; letter-spacing:-.45px; ma
 .publication-study-image svg { display:block; width:100%; height:100%; }
 .publication-study-image .progressive-image { width:100%; height:100%; }
 .publication-study-image img { display:block; width:100%; height:100%; object-fit:contain; }
-.publication.has-thumbnail.has-wide-figure,
+.publication.has-thumbnail.has-wide-figure { grid-template-columns:minmax(0,1fr) min(420px, calc(100% - 410px)); }
 .publication.has-thumbnail.has-task-pair { grid-template-columns:minmax(0,1fr) 360px; }
 .has-wide-figure .publication-thumbnail, .has-wide-figure .publication-thumbnail svg { width:100%; height:auto; }
 .has-wide-figure .publication-thumbnail img, .has-wide-figure .publication-thumbnail .progressive-image { width:100%; height:auto; }
