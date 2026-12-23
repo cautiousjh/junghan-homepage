@@ -89,6 +89,8 @@ def render_paper(p):
             name = f'<strong>{name}</strong>'
         if a.get('equal'):
             name += '<sup aria-label="equal contribution">*</sup>'
+        if a.get('corresponding'):
+            name += '<sup aria-label="corresponding author">†</sup>'
         authors.append(name)
     author_text = ', '.join(authors[:-1]) + ', &amp; ' + authors[-1] if len(authors) > 2 else ' &amp; '.join(authors)
     label = e(p['title'])
@@ -107,11 +109,18 @@ def render_paper(p):
     links = f'<div class="paper-links">{links}</div>' if links else ''
     year_class = ' forthcoming' if p['year'] == 'In press' else ''
     details = ', ' + e(p['details']) if p.get('details') else ''
+    arxiv_id = p.get('arxiv_id')
+    if arxiv_id:
+        pdf = link({'url': 'https://arxiv.org/pdf/' + arxiv_id, 'label': '[PDF]'})
+        details = f' {e(arxiv_id)} &nbsp; {pdf}'
     year = f'<div class="publication-year{year_class}">{e(p["year"])}</div>'
     visual = year
     classes = 'publication'
     if p.get('figures'):
         classes += ' has-thumbnail'
+        wide = p.get('figure_layout') == 'wide'
+        if wide:
+            classes += ' has-wide-figure'
         thumbnails = []
         for figure_index, figure in enumerate(p['figures']):
             alt = e(figure['alt'])
@@ -123,7 +132,8 @@ def render_paper(p):
                 masks = ''.join(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#fff"/>' for x, y, w, h in figure.get('mask_rects', []))
                 asset = display_image(figure['thumbnail'])
                 preview = (f'<image href="{asset["preview"]}" width="{figure["width"]}" height="{figure["height"]}" aria-hidden="true"/>') if asset.get('preview') else ''
-                img = f'<svg viewBox="{crop}" width="180" height="108" role="img" aria-label="{alt}">{clip}<g clip-path="url(#{clip_id})">{preview}<image href="{e(asset["path"])}" width="{figure["width"]}" height="{figure["height"]}"/>{masks}</g></svg>'
+                svg_width, svg_height = (w, h) if wide else (180, 108)
+                img = f'<svg viewBox="{crop}" width="{svg_width}" height="{svg_height}" role="img" aria-label="{alt}">{clip}<g clip-path="url(#{clip_id})">{preview}<image href="{e(asset["path"])}" width="{figure["width"]}" height="{figure["height"]}"/>{masks}</g></svg>'
             else:
                 img = progressive_image(figure['thumbnail'], figure['alt'], figure['width'], figure['height'])
             if p['links']:
@@ -333,7 +343,7 @@ main = f'''<section class="profile" id="about" aria-labelledby="profile-name">
 {interests}
 {render_news(news)}
 <section class="publications" id="publications" aria-labelledby="publications-title">
-  <div class="section-heading"><h2 id="publications-title">{e(site['publications_heading'])}</h2><div class="section-heading-meta"><p class="contribution-note">* Equal contribution.</p></div></div>
+  <div class="section-heading"><h2 id="publications-title">{e(site['publications_heading'])}</h2><div class="section-heading-meta"><p class="contribution-note">* Equal contribution.　† Corresponding authors.</p></div></div>
   <ol class="publications-list">{''.join(render_paper(p) for p in papers)}</ol>
 </section>'''
 main += ''.join(render_extra(s) for s in site.get('additional_sections', []))

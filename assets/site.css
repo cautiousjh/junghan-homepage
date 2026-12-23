@@ -79,7 +79,10 @@ h2 { font-size:26px; font-weight:500; line-height:1.3; letter-spacing:-.45px; ma
 .publication-study-image svg { display:block; width:100%; height:100%; }
 .publication-study-image .progressive-image { width:100%; height:100%; }
 .publication-study-image img { display:block; width:100%; height:100%; object-fit:contain; }
+.publication.has-thumbnail.has-wide-figure,
 .publication.has-thumbnail.has-task-pair { grid-template-columns:minmax(0,1fr) 360px; }
+.has-wide-figure .publication-thumbnail, .has-wide-figure .publication-thumbnail svg { width:100%; height:auto; }
+.has-wide-figure .publication-thumbnail img, .has-wide-figure .publication-thumbnail .progressive-image { width:100%; height:auto; }
 .publication-task-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; width:100%; }
 .publication-task-image { display:flex; align-items:center; justify-content:center; min-width:0; width:100%; height:auto; aspect-ratio:16/9; background:#fff; }
 .publication-task-image svg { display:block; width:100%; height:100%; }
@@ -102,6 +105,7 @@ h2 { font-size:26px; font-weight:500; line-height:1.3; letter-spacing:-.45px; ma
 .authors strong { font-weight:600; color:var(--ink); }
 .authors sup { font-size:10px; line-height:0; }
 .venue { font-size:14px; color:var(--muted); margin:0; }
+.venue a { text-decoration:underline; text-underline-offset:3px; }
 .venue cite { font-style:italic; color:#424c54; }
 .paper-links { display:flex; flex-wrap:wrap; gap:9px; margin-top:11px; }
 .paper-link { display:inline-block; font-size:12px; line-height:1.4; border:1px solid #bdcbd1; padding:4px 10px; border-radius:3px; text-decoration:none; }
@@ -242,7 +246,9 @@ h2 { font-size:26px; font-weight:500; line-height:1.3; letter-spacing:-.45px; ma
  .site-footer { margin-inline:20px; flex-wrap:wrap; gap:4px 16px; }
 }
 @media(max-width:760px) {
+ .publication.has-thumbnail.has-wide-figure,
  .publication.has-thumbnail.has-task-pair { grid-template-columns:minmax(0,1fr); row-gap:18px; }
+ .publication.has-wide-figure .publication-visual,
  .publication.has-task-pair .publication-visual { width:100%; max-width:400px; justify-self:center; }
  .publication-task-pair { gap:16px 12px; }
  .publication-task-image { height:108px; aspect-ratio:auto; }

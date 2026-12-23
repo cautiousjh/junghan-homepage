@@ -76,7 +76,7 @@
       "url": "https://drive.google.com/file/d/12o9VEQjNbDq_iieLeEdzwA9HywopnuXc/view?usp=drive_link"
     }
   ],
-  "publications_heading": "Publications",
+  "publications_heading": "Publications and preprints",
   "additional_sections": [
     {
       "id": "work-in-progress",
@@ -108,23 +108,6 @@
             {
               "name": "Jung Han Shin",
               "self": true
-            },
-            {
-              "name": "S. A. Lee"
-            }
-          ]
-        },
-        {
-          "title": "SPARK: From foundation model representations to controllable interventions for creative ideation.",
-          "authors": [
-            {
-              "name": "Jung Han Shin",
-              "self": true,
-              "equal": true
-            },
-            {
-              "name": "S. Jun",
-              "equal": true
             },
             {
               "name": "S. A. Lee"

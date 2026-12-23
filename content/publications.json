@@ -1,5 +1,49 @@
 [
   {
+    "id": "spark-preprint",
+    "title": "SPARK: From foundation-model representations to controllable feedback for creative ideation",
+    "authors": [
+      {
+        "name": "Jung Han Shin",
+        "self": true
+      },
+      {
+        "name": "S. A. Lee",
+        "corresponding": true
+      },
+      {
+        "name": "S. Jun",
+        "corresponding": true
+      }
+    ],
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "arxiv_id": "2612.36348",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2612.36348"
+      }
+    ],
+    "figures": [
+      {
+        "thumbnail": "/assets/images/publications/spark-figure-1.png",
+        "full": "/assets/images/publications/spark-figure-1.png",
+        "width": 1050,
+        "height": 548,
+        "crop": [
+          0,
+          0,
+          1050,
+          414
+        ],
+        "alt": "SPARK uses language model representations and sparse features to select cues for creative ideation."
+      }
+    ],
+    "figure_layout": "wide",
+    "title_break_after": "SPARK: From foundation-model representations"
+  },
+  {
     "id": "subiculum-navigation-training",
     "title": "A spatiotemporal scaffold in the human subiculum supports episodic memory and its enhancement through navigation training",
     "authors": [

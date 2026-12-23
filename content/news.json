@@ -1,6 +1,14 @@
 [
   {
     "date": "2026-12",
+    "text": "Our new preprint introduces SPARK, a framework that selects cues for creative ideation based on a person’s earlier ideas. [arXiv]",
+    "link": {
+      "label": "[arXiv]",
+      "url": "https://arxiv.org/abs/2612.36348"
+    }
+  },
+  {
+    "date": "2026-12",
     "text": "Our abstract, “Semantic boundaries segment experience and link events in temporal memory,” was accepted for presentation at COSYNE 2027 in Montréal, Canada."
   },
   {

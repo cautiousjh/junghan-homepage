@@ -37,7 +37,10 @@ for paper in papers:
     for figure in figures:
         visible = figure.get('crop', [0, 0, figure['width'], figure['height']])
         box_height = 108 if len(figures) > 1 and figure.get('crop') else 120
-        display_scale = min(180 / visible[2], box_height / visible[3])
+        if paper.get('figure_layout') == 'wide':
+            display_scale = 400 / visible[2]
+        else:
+            display_scale = min(180 / visible[2], box_height / visible[3])
         # 2.5x display density keeps thin figure lines clear on high-DPI screens.
         job = {'display_width': figure['width'] * display_scale,
                'display_height': figure['height'] * display_scale,
